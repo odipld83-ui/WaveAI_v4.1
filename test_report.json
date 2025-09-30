@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-09-30T22:10:59.049516",
+  "summary": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "success_rate": 100.0
+  },
+  "tests": [
+    {
+      "test": "Database Initialization",
+      "success": true,
+      "message": "Toutes les tables créées avec succès",
+      "details": null,
+      "timestamp": "2025-09-30T22:10:59.030457"
+    },
+    {
+      "test": "API Key Management",
+      "success": true,
+      "message": "Sauvegarde et récupération des clés OK",
+      "details": null,
+      "timestamp": "2025-09-30T22:10:59.032723"
+    },
+    {
+      "test": "AI Agent Creation",
+      "success": true,
+      "message": "Tous les agents créés avec succès (5 agents)",
+      "details": null,
+      "timestamp": "2025-09-30T22:10:59.035156"
+    },
+    {
+      "test": "Flask Routes",
+      "success": true,
+      "message": "Toutes les routes principales accessibles",
+      "details": null,
+      "timestamp": "2025-09-30T22:10:59.047372"
+    },
+    {
+      "test": "HTML Templates",
+      "success": true,
+      "message": "Tous les templates présents et valides (3 fichiers)",
+      "details": null,
+      "timestamp": "2025-09-30T22:10:59.047913"
+    },
+    {
+      "test": "Requirements",
+      "success": true,
+      "message": "Fichier requirements.txt complet (5 packages)",
+      "details": null,
+      "timestamp": "2025-09-30T22:10:59.048052"
+    },
+    {
+      "test": "API Mock Responses",
+      "success": true,
+      "message": "Gestion correcte de l'absence de clés API",
+      "details": null,
+      "timestamp": "2025-09-30T22:10:59.048697"
+    }
+  ]
+}
